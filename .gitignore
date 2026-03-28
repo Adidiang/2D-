@@ -1,0 +1,75 @@
+__pycache__
+*.ckpt
+*.safetensors
+*.pth
+.DS_Store
+/ESRGAN/*
+/SwinIR/*
+/repositories
+/venv
+/tmp
+/model.ckpt
+/models/**/*
+/GFPGANv1.3.pth
+/gfpgan/weights/*.pth
+/ui-config.json
+/outputs
+/config.json
+/log
+/webui.settings.bat
+/embeddings
+/styles.csv
+/params.txt
+/styles.csv.bak
+/webui-user.bat
+/webui-user.sh
+/interrogate
+/user.css
+/.idea
+notification.mp3
+/SwinIR
+/textual_inversion
+.vscode
+/extensions
+/test/stdout.txt
+/test/stderr.txt
+/cache.json*
+/config_states/
+/node_modules
+/package-lock.json
+/.coverage*
+/test/test_outputs
+/cache
+trace.json
+/sysinfo-????-??-??-??-??.json
+
+# --- Local venv (alternate name) ---
+.venv/
+
+# --- Game art pipeline: API keys / secrets (category_specs.json 可提交共享) ---
+/game-art-pipeline/pipeline_settings.json
+
+# --- Hugging Face / training caches if placed under repo ---
+hf_cache/
+**/hf_cache/
+animatediff_seq/hf_cache/
+
+# --- OS / editor noise ---
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+*~
+
+# --- Env files (secrets) ---
+.env
+.env.*
+!.env.example
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Optional: local pip / torch download cache in project tree ---
+pip_cache/
+torch_cache/

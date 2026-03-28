@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "styles": [
+    {
+      "id": "default",
+      "name": "默认游戏美术",
+      "positive": "clean composition, readable silhouette, production-ready game art",
+      "negative": "messy composition, unreadable silhouette, over-noisy rendering"
+    },
+    {
+      "id": "anime",
+      "name": "二次元",
+      "positive": "anime style, cel shading, clean lineart, vivid color rhythm",
+      "negative": "photorealistic skin texture, uncanny realism, muddy line quality"
+    },
+    {
+      "id": "painterly",
+      "name": "厚涂插画",
+      "positive": "painterly illustration, rich brush texture, controlled lighting hierarchy",
+      "negative": "flat lighting, low brush definition, washed-out color range"
+    },
+    {
+      "id": "pixel",
+      "name": "像素风",
+      "positive": "pixel art, crisp pixel edges, limited palette, retro game readability",
+      "negative": "anti-aliased blur, smooth gradients, realistic texture noise"
+    },
+    {
+      "id": "ui_icon",
+      "name": "UI 图标",
+      "positive": "game ui icon style, centered object, strong contrast, clear contour",
+      "negative": "complex background, weak contrast, tiny unreadable details"
+    },
+    {
+      "id": "style_custom_1",
+      "name": "新风格",
+      "positive": "",
+      "negative": ""
+    },
+    {
+      "id": "('默认游戏美术', 'default')",
+      "name": "恐怖",
+      "positive": "Don't Starve style, dark gothic fairy tale, thick black outlines, hand-painted flat color, desaturated tones, grotesque and exaggerated, paper cutout style, Tim Burton style, lanky characters, big head small body, harsh shadows, rough hand-drawn texture, eerie wilderness atmosphere",
+      "negative": ""
+    },
+    {
+      "id": "style_custom_2",
+      "name": "新风格",
+      "positive": "",
+      "negative": ""
+    }
+  ]
+}
